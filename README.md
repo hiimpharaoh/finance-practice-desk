@@ -2,7 +2,7 @@
 
 An offline English study tool for people preparing for Levels I and II of the CFA® Program in 2027. All exercises, explanations and local progress tools run in one HTML file.
 
-## [Download v2.0.2 (ZIP)](https://github.com/hiimpharaoh/finance-practice-desk/releases/download/v2.0.2/Finance-Practice-Desk-v2.0.2.zip)
+## [Download v2.0.3 (ZIP)](https://github.com/hiimpharaoh/finance-practice-desk/releases/download/v2.0.3/Finance-Practice-Desk-v2.0.3.zip)
 
 1. Extract the ZIP into a folder you intend to keep.
 2. Open **Finance-Practice-Desk.html** with a recent desktop version of Chrome or Edge. Avoid document previews and private browsing for regular study.
@@ -37,12 +37,13 @@ The two levels use separate records in the current browser profile. No answers a
 
 Before moving, renaming or replacing the HTML file, switching devices or clearing browser data, open **Progress & settings → Export progress** once in each level that you use. Keep the JSON files private. To resume elsewhere, select the matching level and use **Import progress**. Restoring replaces only that level’s record.
 
-Both levels accept their respective v2.0.0 and v2.0.1 backups. Earlier Level I v4 backups can also be imported. Saved scores are preserved, but review may show revised scenarios or answer text for older attempts. Historical mocks without trial designations retain their original 180-question basis.
+Both levels accept their respective v2.0.0, v2.0.1 and v2.0.2 backups. Earlier Level I v4 backups can also be imported. Saved scores are preserved, but review may show revised scenarios or answer text for older attempts. Historical mocks without trial designations retain their original 180-question basis.
 
 ## Version history
 
 | Version | Scope | Availability |
 | --- | --- | --- |
+| [2.0.3](https://github.com/hiimpharaoh/finance-practice-desk/releases/tag/v2.0.3) | Revised 22 questions to resolve conflicting forecast data, clarify assumptions and improve explanations and wording | [Download ZIP](https://github.com/hiimpharaoh/finance-practice-desk/releases/download/v2.0.3/Finance-Practice-Desk-v2.0.3.zip) |
 | [2.0.2](https://github.com/hiimpharaoh/finance-practice-desk/releases/tag/v2.0.2) | Fixed mock generation, review during timed sessions, countdown display and progress recovery | [Download ZIP](https://github.com/hiimpharaoh/finance-practice-desk/releases/download/v2.0.2/Finance-Practice-Desk-v2.0.2.zip) |
 | [2.0.1](https://github.com/hiimpharaoh/finance-practice-desk/releases/tag/v2.0.1) | Clarified questions and explanations, corrected mock breakdowns, retest timing and completion counts | [Download ZIP](https://github.com/hiimpharaoh/finance-practice-desk/releases/download/v2.0.1/Finance-Practice-Desk-v2.0.1.zip) |
 | [2.0.0](https://github.com/hiimpharaoh/finance-practice-desk/releases/tag/v2.0.0) | 2027 practice for Levels I and II, study index, mock scoring and revised explanations | Public download |
