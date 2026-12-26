@@ -2,7 +2,7 @@
 
 An offline English study tool for people preparing for Levels I and II of the CFA® Program in 2027. All exercises, explanations and local progress tools run in one HTML file.
 
-**[Download v2.0.0](https://github.com/hiimpharaoh/finance-practice-desk/archive/refs/tags/v2.0.0.zip)** · [Version history](https://github.com/hiimpharaoh/finance-practice-desk/releases)
+**[Download v2.0.1](https://github.com/hiimpharaoh/finance-practice-desk/archive/refs/tags/v2.0.1.zip)** · [Version history](https://github.com/hiimpharaoh/finance-practice-desk/releases)
 
 1. Extract the ZIP into a folder you intend to keep.
 2. Open **Finance-Practice-Desk.html** with a recent desktop version of Chrome or Edge. Avoid document previews and private browsing for regular study.
@@ -25,7 +25,7 @@ The banks include variations on the same methods. The counts describe available 
 
 **Level I.** Click an answer or press A, B or C. The practice tracker treats guesses as misses and schedules retests after three intervening answers. See **Readiness criteria** for the training targets that unlock mocks. Mock answers use ascending values for numerical choices and generally show shorter text choices first. Routine drills vary the order to discourage memorizing answer positions. The separate training score treats guesses as misses across the entire paper. The mock score counts correct selections, including guesses, only on scored items.
 
-**Level II.** Read the case and submit four answers together. The timed mock is available immediately. You can flag cases, change selections and move between cases within the current session. The countdown continues if you switch levels or close the file. Both levels allow a break before you start session two.
+**Level II.** Read the case and submit four answers together. A case counts as complete when all four questions are answered in the same submission. Blanks count as misses. The timed mock is available immediately. You can flag cases, change selections and move between cases within the current session. The countdown continues if you switch levels or close the file. Both levels allow a break before you start session two.
 
 The study index is an independent checklist. A check means you selected an answer for that question and submitted the exercise. Blank answers stay unchecked. A single example does not establish mastery of every application of a learning objective. Consult the current [Level I](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-i-exam) and [Level II](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-ii-exam) exam information for the official requirements. This app does not complete the required Practical Skills Module or predict a passing score.
 
@@ -35,12 +35,13 @@ The two levels use separate records in the current browser profile. No answers a
 
 Before moving, renaming or replacing the HTML file, switching devices or clearing browser data, open **Progress & settings → Export progress** once in each level that you use. Keep the JSON files private. To resume elsewhere, select the matching level and use **Import progress**. Restoring replaces only that level’s record.
 
-Earlier Level I v4 backups can be imported. Saved scores are preserved, but review may show revised scenarios or answer text for older attempts. Historical mocks without trial designations retain their original 180-question basis.
+Both levels accept their respective v2.0.0 backups. Earlier Level I v4 backups can also be imported. Saved scores are preserved, but review may show revised scenarios or answer text for older attempts. Historical mocks without trial designations retain their original 180-question basis.
 
 ## Version history
 
 | Version | Scope | Availability |
 | --- | --- | --- |
+| [2.0.1](https://github.com/hiimpharaoh/finance-practice-desk/releases/tag/v2.0.1) | Clarified questions and explanations, corrected mock breakdowns, retest timing and completion counts | Current download |
 | [2.0.0](https://github.com/hiimpharaoh/finance-practice-desk/releases/tag/v2.0.0) | 2027 practice for Levels I and II, study index, mock scoring and revised explanations | Public download |
 | 1.0.0 | Earlier Level I practice and its original exercise bank | Private archive for the owner |
 
