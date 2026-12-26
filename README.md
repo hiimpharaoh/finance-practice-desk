@@ -1,8 +1,14 @@
 # Finance Practice Desk
 
-Prepare for Levels I and II of the 2027 CFA® Program with practice questions, timed mocks and **317 original lessons across ten topics**. The English lessons include optional Chinese reading guides. The textbook, exercises, interactive examples and progress tools work offline in a single HTML file.
+Finance Practice Desk is a free, independent study tool for learners preparing for Levels I and II of the 2027 CFA® Program. Practice questions, timed mocks and **317 English lessons across ten topics** work offline in one HTML file. The lessons include optional Chinese reading guides. CFA Institute has no affiliation with this project.
 
-## [Download v2.1.0 (ZIP)](https://github.com/hiimpharaoh/finance-practice-desk/releases/download/v2.1.0/Finance-Practice-Desk-v2.1.0.zip)
+## [Download v2.1.0 (ZIP)](https://github.com/hiimpharaoh/finance-practice-desk/releases/download/v2.1.0/Finance-Practice-Desk-v2.1.0-study.zip)
+
+**Studying with classmates?** Share [this project page](https://github.com/hiimpharaoh/finance-practice-desk) in your class chat. Each person can download a free copy for personal, noncommercial study. Discuss the reasoning in your own words and keep progress files private. The [personal study license](LICENSE.md) covers individual use and private backups. It does not authorize reposting the files, hosting a copy, redistributing the question bank or selling access.
+
+**Already using v2.1.0?** This download updates only the README and license. You can keep using your existing HTML file and progress.
+
+### Getting started
 
 **Upgrading?** In your old file, use **Progress & settings → Export progress** once for each level you study. Keep both private backups until you have checked your progress in the new file.
 
@@ -55,7 +61,7 @@ Both levels accept their own v2.0.0, v2.0.1, v2.0.2 and v2.0.3 backups. The v2.1
 
 | Version | Scope | Availability |
 | --- | --- | --- |
-| [2.1.0](https://github.com/hiimpharaoh/finance-practice-desk/releases/tag/v2.1.0) | Added the offline textbook, choice-specific explanations, formulas, interactive examples, knowledge checks and a review list by chapter | [Download ZIP](https://github.com/hiimpharaoh/finance-practice-desk/releases/download/v2.1.0/Finance-Practice-Desk-v2.1.0.zip) |
+| [2.1.0](https://github.com/hiimpharaoh/finance-practice-desk/releases/tag/v2.1.0) | Added the offline textbook, choice-specific explanations, formulas, interactive examples, knowledge checks and a review list by chapter | [Current ZIP](https://github.com/hiimpharaoh/finance-practice-desk/releases/download/v2.1.0/Finance-Practice-Desk-v2.1.0-study.zip) · [Original ZIP](https://github.com/hiimpharaoh/finance-practice-desk/releases/download/v2.1.0/Finance-Practice-Desk-v2.1.0.zip) |
 | [2.0.3](https://github.com/hiimpharaoh/finance-practice-desk/releases/tag/v2.0.3) | Revised 22 questions to resolve conflicting forecast data, clarify assumptions and improve explanations and wording | [Download ZIP](https://github.com/hiimpharaoh/finance-practice-desk/releases/download/v2.0.3/Finance-Practice-Desk-v2.0.3.zip) |
 | [2.0.2](https://github.com/hiimpharaoh/finance-practice-desk/releases/tag/v2.0.2) | Fixed mock generation, review during timed sessions, countdown display and progress recovery | [Download ZIP](https://github.com/hiimpharaoh/finance-practice-desk/releases/download/v2.0.2/Finance-Practice-Desk-v2.0.2.zip) |
 | [2.0.1](https://github.com/hiimpharaoh/finance-practice-desk/releases/tag/v2.0.1) | Clarified questions and explanations, corrected mock breakdowns, retest timing and completion counts | [Download ZIP](https://github.com/hiimpharaoh/finance-practice-desk/releases/download/v2.0.1/Finance-Practice-Desk-v2.0.1.zip) |
@@ -66,12 +72,18 @@ Both levels accept their own v2.0.0, v2.0.1, v2.0.2 and v2.0.3 backups. The v2.1
 
 To return to a public version, open [Releases](https://github.com/hiimpharaoh/finance-practice-desk/releases), select the version and download the ZIP linked in its release notes. For v2.0.0, choose **Source code (zip)**. Extract to a separate folder. Keep the earlier file and export a progress backup before switching. Older versions may not recognize new questions, so keep a separate backup for each version. Version numbers refer to the app. The v4 label on an older progress backup describes its file format.
 
-## Sources, limitations and permitted use
+## Sources and limitations
 
-The lessons and exercise bank were developed with AI assistance using financial formulas and fictional scenarios. They are independent study aids. They contain no reproduction of the official curriculum or collection of past exam papers. The exercise bank and grading engine are unchanged from v2.0.3.
+The lessons and exercises use fictional scenarios and financial formulas. AI tools assisted with drafting, research and checks, including batch checks of public reference links. Practice questions are simulations. Scores are for self-assessment and cannot predict exam results. The materials may contain errors or omissions and provide no investment advice. The exercise bank and grading engine are unchanged from v2.0.3.
 
-Use the [2027 Level I topic outline](https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf), [2027 Level II topic outline](https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/2027-cfa_l2_topic_outline.pdf) and the [Learning Ecosystem](https://www.cfainstitute.org/programs/cfa-program/learning-ecosystem) for official material. Some chapters link to earlier public topic overviews for background. The app labels their publication year. Registered resources may require sign-in. Coverage follows the practice bank and may contain errors or omissions. Check important conclusions against your current curriculum.
+For official material, consult the [2027 Level I topic outline](https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf), [2027 Level II topic outline](https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/2027-cfa_l2_topic_outline.pdf) and [Learning Ecosystem](https://www.cfainstitute.org/programs/cfa-program/learning-ecosystem). Some chapters link to earlier public overviews for background. Check important conclusions against your current curriculum. Use your own authorized account when required. Each external site has its own terms. A link gives no permission to copy or redistribute its contents.
 
-Personal noncommercial study is permitted under the [license](LICENSE.md). Share the repository link so that other students can get the current edition.
+The [license](LICENSE.md) applies only to rights held by the contributors. It preserves statutory exceptions and rights granted through GitHub, including viewing and forking. Keep the notices with your copy. For other uses, obtain any necessary permission from the relevant rights holders.
 
-This independent project has no affiliation with CFA Institute. CFA Institute does not endorse, promote, review or warrant the accuracy or quality of this tool. CFA® and Chartered Financial Analyst® are registered trademarks owned by CFA Institute. Other marks belong to their respective owners.
+CFA® and Chartered Financial Analyst® are registered trademarks owned by CFA Institute. CFA Institute does not sponsor, endorse, review or warrant this tool. Other marks belong to their respective owners.
+
+## Report a problem
+
+For an error or a rights concern, [open a GitHub issue](https://github.com/hiimpharaoh/finance-practice-desk/issues/new). Give the app version, level, topic and chapter or case title. Describe the concern in your own words. A public source link can help locate the material.
+
+**Issues are public.** Leave out real or recalled exam questions, details of what an exam tested, restricted study materials, screenshots of protected content, credentials, personal information and progress files. Follow your exam confidentiality obligations. For a formal copyright or trademark report, use [GitHub’s reporting channels](https://docs.github.com/en/site-policy/content-removal-policies/submitting-content-removal-requests) directly.

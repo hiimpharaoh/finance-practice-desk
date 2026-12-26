@@ -1,13 +1,33 @@
-# Personal study license
+# Finance Practice Desk personal study license
 
-This permission applies only to the rights the project contributors hold in the software, exercises, explanations and documentation of Finance Practice Desk.
+**Free for individual, noncommercial study.** You and your classmates can each download the app, work through exercises offline and discuss the concepts together. Share the [project link](https://github.com/hiimpharaoh/finance-practice-desk) so each learner can get a copy directly.
 
-You may download and run an unmodified copy on your own devices for private, noncommercial study, at no charge. You may make private backup copies and move your personal progress files between your own devices. Keep the notices with each copy. Share the repository link with other learners.
+## What you can do
 
-This permission does not grant a right to redistribute or republish the files or question bank, sell access, offer a hosted copy, include the content in a training service, or distribute modified versions. Other uses require separate permission from the relevant rights holders.
+The contributors grant each learner a nonexclusive, worldwide, royalty-free license to download, store and run unmodified copies on their own devices for personal, noncommercial study. Keep the license and notices with your copies. You may make private backups, transfer your own progress between devices and discuss solutions in your own words in a free study group.
 
-Nothing here limits rights provided by applicable law or rights granted under GitHub’s terms for use of the public repository on GitHub. Third-party trademarks, linked publications and external websites remain subject to their own terms. No trade mark license or claim of ownership over financial principles, facts or formulas is intended.
+## What needs separate permission
 
-The material is provided as available for education. It can contain mistakes. It provides no investment advice, assurance of complete syllabus coverage or guarantee of exam performance. To the extent permitted by applicable law, no warranty is given.
+Unless applicable law or other rights already allow it, get the relevant rights holders’ permission before doing any of the following, even for free.
 
-CFA® and Chartered Financial Analyst® are registered trademarks owned by CFA Institute. CFA Institute is not affiliated with this project and does not endorse or review it.
+- Sending the ZIP or HTML file to a class group, mirroring it on a shared drive or publishing a hosted or modified copy.
+- Extracting and redistributing the question bank, cases, lessons, explanations or illustrations, including in translations, slide decks or datasets.
+- Selling copies, charging for access, bundling the materials with a course or using them to provide a training service.
+
+## Third-party rights and exam integrity
+
+This license covers only rights the contributors hold. It claims no ownership of financial facts, principles, methods or formulas. External links grant no rights to copy, translate or redistribute third-party publications or to share account access. Follow the terms of each site and any exam confidentiality obligations that apply to you.
+
+Do not submit confidential exam content, recalled exam questions, restricted course materials or credentials to this project. Describe a concern without uploading the source material.
+
+CFA® and Chartered Financial Analyst® are registered trademarks owned by CFA Institute. This project is independent. CFA Institute does not sponsor, endorse, review or warrant it. No trademark license is granted.
+
+## Accuracy and legal safeguards
+
+**The software and AI-assisted study materials may contain errors or omissions.** Check important conclusions against current authorized sources. The materials are for education only. They offer no investment advice, promise of syllabus coverage or guarantee of exam results.
+
+The materials are provided as available, without warranty to the extent permitted by law. Nothing in this license excludes rights or liabilities that cannot lawfully be excluded, limits statutory exceptions or overrides rights granted under the [GitHub Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service), including viewing and forking on GitHub.
+
+## Questions about rights
+
+For an error or rights concern, see [how to report it](https://github.com/hiimpharaoh/finance-practice-desk#report-a-problem). You may also use [GitHub’s reporting channels](https://docs.github.com/en/site-policy/content-removal-policies/submitting-content-removal-requests) directly.
