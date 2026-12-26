@@ -1,14 +1,26 @@
 # Finance Practice Desk
 
-An offline English study tool for people preparing for Levels I and II of the CFA® Program in 2027. All exercises, explanations and local progress tools run in one HTML file.
+Prepare for Levels I and II of the 2027 CFA® Program with practice questions, timed mocks and **317 original lessons across ten topics**. The English lessons include optional Chinese reading guides. The textbook, exercises, interactive examples and progress tools work offline in a single HTML file.
 
-## [Download v2.0.3 (ZIP)](https://github.com/hiimpharaoh/finance-practice-desk/releases/download/v2.0.3/Finance-Practice-Desk-v2.0.3.zip)
+## [Download v2.1.0 (ZIP)](https://github.com/hiimpharaoh/finance-practice-desk/releases/download/v2.1.0/Finance-Practice-Desk-v2.1.0.zip)
 
-1. Extract the ZIP into a folder you intend to keep.
-2. Open **Finance-Practice-Desk.html** with a recent desktop version of Chrome or Edge. Avoid document previews and private browsing for regular study.
-3. Choose **Level I** or **Level II**. Open **Study index** to find an exercise by skill, or start mixed practice.
+**Upgrading?** In your old file, use **Progress & settings → Export progress** once for each level you study. Keep both private backups until you have checked your progress in the new file.
 
-No account or server is required. Practice works offline. Optional external links in Resources need an internet connection.
+1. Extract the ZIP to a folder you intend to keep. Leave your earlier version in its own folder.
+2. Open **Finance-Practice-Desk.html** in a recent desktop version of Chrome or Edge. Use a regular browser profile to keep progress between sessions.
+3. Choose **Level I** or **Level II**. To restore your record, open **Progress & settings → Import progress** in the matching level. To start fresh, open **Textbook**, explore the **Study index** or start a practice session.
+
+No installation, account or server is needed. Only optional links to online references require an internet connection.
+
+## Learn from a missed question
+
+- **Read lesson** opens the relevant chapter after you submit an answer. See what your choice implies, expand the original question and follow a worked example. Each Level II question links separately, even within the same case.
+- **Formula sheet** shows the variables and assumptions behind the calculation. For a judgment call, **Decision rule** explains how to weigh the facts.
+- **Try it yourself** lets you vary an input in 247 interactive examples. Every chapter also has two unscored checks, including a variation that changes the conditions. When another exercise is available in this level, you can practice it or retry the original.
+- **Textbook → Revisit** groups misses by chapter using your latest submission for each question. It includes blanks and Level I guesses. A correct retry of that question clears it from this list. The Level I spaced practice schedule continues to track skills separately.
+- Search for a concept in English or Chinese. Use **Save** to bookmark a chapter and **Mark as read** to track reading. These lists belong to the level you are using. Reading and the 634 knowledge checks do not change practice scores.
+
+To see how this works, select **Level I**, open **Textbook** and search for **forward rate**. In **Isolating a forward rate**, compare the two-year gain with the annual forward rate. Change the five-year spot rate and see why the two percentages differ.
 
 ## What you can practice
 
@@ -27,7 +39,7 @@ The banks include variations on the same methods. The counts describe available 
 
 **Level II.** Read the case and submit four answers together. A case counts as complete when all four questions are answered in the same submission. Blanks count as misses. The timed mock is available immediately. You can flag cases, change selections and move between cases within the current session. The countdown continues if you switch levels or close the file. Both levels allow a break before you start session two.
 
-While a mock is in progress, previous solutions for questions or cases on that paper stay hidden until both sessions are submitted.
+In the level with an active mock, the textbook and previous solutions for questions or cases on that paper stay hidden until both sessions are submitted, including during the break.
 
 The study index is an independent checklist. A check means you selected an answer for that question and submitted the exercise. Blank answers stay unchecked. A single example does not establish mastery of every application of a learning objective. Consult the current [Level I](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-i-exam) and [Level II](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-ii-exam) exam information for the official requirements. This app does not complete the required Practical Skills Module or predict a passing score.
 
@@ -37,12 +49,13 @@ The two levels use separate records in the current browser profile. No answers a
 
 Before moving, renaming or replacing the HTML file, switching devices or clearing browser data, open **Progress & settings → Export progress** once in each level that you use. Keep the JSON files private. To resume elsewhere, select the matching level and use **Import progress**. Restoring replaces only that level’s record.
 
-Both levels accept their respective v2.0.0, v2.0.1 and v2.0.2 backups. Earlier Level I v4 backups can also be imported. Saved scores are preserved, but review may show revised scenarios or answer text for older attempts. Historical mocks without trial designations retain their original 180-question basis.
+Both levels accept their own v2.0.0, v2.0.1, v2.0.2 and v2.0.3 backups. The v2.1.0 backups include your saved chapters and reading marks. Earlier Level I v4 backups can also be imported. Saved scores are preserved, but review may show revised scenarios or answer text for older attempts. Historical mocks without trial designations retain their original 180-question basis.
 
 ## Version history
 
 | Version | Scope | Availability |
 | --- | --- | --- |
+| [2.1.0](https://github.com/hiimpharaoh/finance-practice-desk/releases/tag/v2.1.0) | Added the offline textbook, choice-specific explanations, formulas, interactive examples, knowledge checks and a review list by chapter | [Download ZIP](https://github.com/hiimpharaoh/finance-practice-desk/releases/download/v2.1.0/Finance-Practice-Desk-v2.1.0.zip) |
 | [2.0.3](https://github.com/hiimpharaoh/finance-practice-desk/releases/tag/v2.0.3) | Revised 22 questions to resolve conflicting forecast data, clarify assumptions and improve explanations and wording | [Download ZIP](https://github.com/hiimpharaoh/finance-practice-desk/releases/download/v2.0.3/Finance-Practice-Desk-v2.0.3.zip) |
 | [2.0.2](https://github.com/hiimpharaoh/finance-practice-desk/releases/tag/v2.0.2) | Fixed mock generation, review during timed sessions, countdown display and progress recovery | [Download ZIP](https://github.com/hiimpharaoh/finance-practice-desk/releases/download/v2.0.2/Finance-Practice-Desk-v2.0.2.zip) |
 | [2.0.1](https://github.com/hiimpharaoh/finance-practice-desk/releases/tag/v2.0.1) | Clarified questions and explanations, corrected mock breakdowns, retest timing and completion counts | [Download ZIP](https://github.com/hiimpharaoh/finance-practice-desk/releases/download/v2.0.1/Finance-Practice-Desk-v2.0.1.zip) |
@@ -55,7 +68,9 @@ To return to a public version, open [Releases](https://github.com/hiimpharaoh/fi
 
 ## Sources, limitations and permitted use
 
-The exercise bank was developed with AI assistance, financial formulas and fictional scenarios. The public edition uses revised ethics exercises, additional coverage drills and independently constructed case sets. It does not include a copy of the curriculum or a collection of past exam papers. Errors and omissions are possible. Check important conclusions against current study materials.
+The lessons and exercise bank were developed with AI assistance using financial formulas and fictional scenarios. They are independent study aids. They contain no reproduction of the official curriculum or collection of past exam papers. The exercise bank and grading engine are unchanged from v2.0.3.
+
+Use the [2027 Level I topic outline](https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf), [2027 Level II topic outline](https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/2027-cfa_l2_topic_outline.pdf) and the [Learning Ecosystem](https://www.cfainstitute.org/programs/cfa-program/learning-ecosystem) for official material. Some chapters link to earlier public topic overviews for background. The app labels their publication year. Registered resources may require sign-in. Coverage follows the practice bank and may contain errors or omissions. Check important conclusions against your current curriculum.
 
 Personal noncommercial study is permitted under the [license](LICENSE.md). Share the repository link so that other students can get the current edition.
 
