@@ -1,10 +1,8 @@
 # Finance Practice Desk
 
-[![Total release downloads](https://img.shields.io/github/downloads/hiimpharaoh/finance-practice-desk/total?label=downloads&color=137c75)](https://github.com/hiimpharaoh/finance-practice-desk/releases)
-
 An offline English study tool for people preparing for Levels I and II of the CFA® Program in 2027. All exercises, explanations and local progress tools run in one HTML file.
 
-**[Download v2.0.1 (ZIP)](https://github.com/hiimpharaoh/finance-practice-desk/releases/download/v2.0.1/Finance-Practice-Desk-v2.0.1.zip)** · [Version history](https://github.com/hiimpharaoh/finance-practice-desk/releases)
+## [Download v2.0.1 (ZIP)](https://github.com/hiimpharaoh/finance-practice-desk/releases/download/v2.0.1/Finance-Practice-Desk-v2.0.1.zip)
 
 1. Extract the ZIP into a folder you intend to keep.
 2. Open **Finance-Practice-Desk.html** with a recent desktop version of Chrome or Edge. Avoid document previews and private browsing for regular study.
@@ -47,7 +45,9 @@ Both levels accept their respective v2.0.0 backups. Earlier Level I v4 backups c
 | [2.0.0](https://github.com/hiimpharaoh/finance-practice-desk/releases/tag/v2.0.0) | 2027 practice for Levels I and II, study index, mock scoring and revised explanations | Public download |
 | 1.0.0 | Earlier Level I practice and its original exercise bank | Private archive for the owner |
 
-To return to a public version, open **Releases**, select the version and download the ZIP linked in its release notes. For v2.0.0, choose **Source code (zip)**. Extract to a separate folder. Keep the earlier file and export a progress backup before switching. Older versions may not recognize new questions, so keep a separate backup for each version. Version numbers refer to the app. The v4 label on an older progress backup describes its file format.
+![Total downloads across releases](https://img.shields.io/github/downloads/hiimpharaoh/finance-practice-desk/total?label=Total%20downloads&color=64748b)
+
+To return to a public version, open [Releases](https://github.com/hiimpharaoh/finance-practice-desk/releases), select the version and download the ZIP linked in its release notes. For v2.0.0, choose **Source code (zip)**. Extract to a separate folder. Keep the earlier file and export a progress backup before switching. Older versions may not recognize new questions, so keep a separate backup for each version. Version numbers refer to the app. The v4 label on an older progress backup describes its file format.
 
 ## Sources, limitations and permitted use
 
