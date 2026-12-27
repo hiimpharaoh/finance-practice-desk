@@ -1,34 +1,44 @@
 # Finance Practice Desk
 
-Finance Practice Desk is a free, independent study tool for learners preparing for Levels I and II of the 2027 CFA® Program. Practice questions, timed mocks and **317 English lessons across ten topics** work offline in one HTML file. The lessons include optional Chinese reading guides. CFA Institute has no affiliation with this project.
+**[Download v2.1.0 (ZIP)](https://github.com/hiimpharaoh/finance-practice-desk/releases/download/v2.1.0/Finance-Practice-Desk-v2.1.0-study.zip)** · [Quick start](#quick-start) · [Worked example](#worked-example) · [Version history](#version-history)
 
-## [Download v2.1.0 (ZIP)](https://github.com/hiimpharaoh/finance-practice-desk/releases/download/v2.1.0/Finance-Practice-Desk-v2.1.0-study.zip)
+An offline study tool for Levels I and II of the 2027 CFA® Program. When you miss a question, open the lesson from your answer, check the formula and change an input to see where the calculation went wrong.
 
-**Studying with classmates?** Share [this project page](https://github.com/hiimpharaoh/finance-practice-desk) in your class chat. Each person can download a free copy for personal, noncommercial study. Discuss the reasoning in your own words and keep progress files private. The [personal study license](LICENSE.md) covers individual use and private backups. It does not authorize reposting the files, hosting a copy, redistributing the question bank or selling access.
+Practice, timed mocks and 317 English lessons with optional Chinese guides run in one HTML file. The project is independent of CFA Institute and free for [personal, noncommercial study](LICENSE.md).
 
-**Already using v2.1.0?** This download updates only the README and license. You can keep using your existing HTML file and progress.
+![Level I practice screen with mixed practice, the study index and the offline textbook](docs/images/practice.webp)
 
-### Getting started
+## Quick start
 
-**Upgrading?** In your old file, use **Progress & settings → Export progress** once for each level you study. Keep both private backups until you have checked your progress in the new file.
+1. Extract the ZIP to a folder you plan to keep. If you are upgrading, [back up your progress](#progress-and-privacy) first and keep the old file in a separate folder.
+2. Open **Finance-Practice-Desk.html** in a regular Chrome or Edge window on your computer. No installation, account or server is required.
+3. Choose **Level I** or **Level II**. Start a practice session or open **Textbook** and search in English or Chinese. Only links to online references need an internet connection.
 
-1. Extract the ZIP to a folder you intend to keep. Leave your earlier version in its own folder.
-2. Open **Finance-Practice-Desk.html** in a recent desktop version of Chrome or Edge. Use a regular browser profile to keep progress between sessions.
-3. Choose **Level I** or **Level II**. To restore your record, open **Progress & settings → Import progress** in the matching level. To start fresh, open **Textbook**, explore the **Study index** or start a practice session.
+**Already on v2.1.0?** Keep your current file and progress. Both v2.1.0 downloads contain the same app. Only the README and license differ.
 
-No installation, account or server is needed. Only optional links to online references require an internet connection.
+## Worked example
 
-## Learn from a missed question
+**Why is 17.76% the wrong answer?** Suppose the three-year spot rate is 6% and the five-year spot rate is 7%, both compounded annually. What annual forward rate do they imply for years four and five?
 
-- **Read lesson** opens the relevant chapter after you submit an answer. See what your choice implies, expand the original question and follow a worked example. Each Level II question links separately, even within the same case.
-- **Formula sheet** shows the variables and assumptions behind the calculation. For a judgment call, **Decision rule** explains how to weigh the facts.
-- **Try it yourself** lets you vary an input in 247 interactive examples. Every chapter also has two unscored checks, including a variation that changes the conditions. When another exercise is available in this level, you can practice it or retry the original.
-- **Textbook → Revisit** groups misses by chapter using your latest submission for each question. It includes blanks and Level I guesses. A correct retry of that question clears it from this list. The Level I spaced practice schedule continues to track skills separately.
-- Search for a concept in English or Chinese. Use **Save** to bookmark a chapter and **Mark as read** to track reading. These lists belong to the level you are using. Reading and the 634 knowledge checks do not change practice scores.
+If you choose 17.76%, select **Read lesson** after submitting your answer. The lesson shows which part of the calculation you got right.
 
-To see how this works, select **Level I**, open **Textbook** and search for **forward rate**. In **Isolating a forward rate**, compare the two-year gain with the annual forward rate. Change the five-year spot rate and see why the two percentages differ.
+![The lesson identifies 17.76% as the total return over two years](docs/images/review.webp)
 
-## What you can practice
+Divide the five-year growth factor by the three-year growth factor to isolate the final two years.
+
+| Calculation | Result |
+| --- | ---: |
+| Growth factor over years four and five | 1.07⁵ ÷ 1.06³ ≈ 1.177609 |
+| Total gain over both years | 1.177609 − 1 ≈ **17.76%** |
+| Annual forward rate | √1.177609 − 1 ≈ **8.52%** |
+
+To try it without answering a question, go to **Level I → Textbook**, search for **Isolating a forward rate** and open **Try it yourself**.
+
+![Interactive example showing the five-year rate slider, growth factor, two-year gain and annual forward rate](docs/images/forward-rate.webp)
+
+Move the five-year spot rate down to **6%**. Both spot rates now match. The annual forward rate falls to **6.00%**, while two years of compounding produce a **12.36%** gain.
+
+## Practice and review
 
 | | Level I | Level II |
 | --- | --- | --- |
@@ -39,7 +49,21 @@ To see how this works, select **Level I**, open **Textbook** and search for **fo
 | Mock score | 160 scored questions, 20 trial questions | 20 scored cases, 2 trial cases |
 | Review | Reasoning, common mistakes, pacing and selected calculator steps | Case exhibits, answers, worked explanations and case times |
 
-The banks include variations on the same methods. The counts describe available exercises. They do not represent unique concepts or actual exam items. The Level II bank contains 155 case types.
+The exercise counts include variations on the same methods. Level II covers 155 case types. All exercises are simulations. Each question links to a lesson, including individual questions within a case.
+
+<details>
+<summary>Lessons, formulas and the review list</summary>
+
+The textbook covers ten topics. Use **Formula sheet** to check variables and assumptions, or **Decision rule** to work through a judgment call. In 247 interactive examples you can change an input and see the result. Each chapter includes two unscored checks, one with different conditions. Reading and all 634 checks leave practice scores unchanged.
+
+**Textbook → Revisit** groups missed questions by chapter. It uses the latest submission for each question, including blanks and Level I guesses. A correct retry clears that question from the list. Level I tracks skills separately for spaced practice, so the same skill may come up again.
+
+Use **Save** to bookmark a chapter and **Mark as read** to track reading in the current level. You can retry the original question or practice another exercise when one is available.
+
+</details>
+
+<details>
+<summary>Scoring, retests and timed mock rules</summary>
 
 **Level I.** Click an answer or press A, B or C. The practice tracker treats guesses as misses and schedules retests after three other practice attempts. Skips count toward that interval. Mock questions do not. See **Readiness criteria** for the training targets that unlock mocks. Mock answers use ascending values for numerical choices and generally show shorter text choices first. Routine drills vary the order to discourage memorizing answer positions. The separate training score treats guesses as misses across the entire paper. The mock score counts correct selections, including guesses, only on scored items.
 
@@ -49,15 +73,29 @@ In the level with an active mock, the textbook and previous solutions for questi
 
 The study index is an independent checklist. A check means you selected an answer for that question and submitted the exercise. Blank answers stay unchecked. A single example does not establish mastery of every application of a learning objective. Consult the current [Level I](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-i-exam) and [Level II](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-ii-exam) exam information for the official requirements. This app does not complete the required Practical Skills Module or predict a passing score.
 
+</details>
+
 ## Progress and privacy
 
-The two levels use separate records in the current browser profile. No answers are sent to the repository owner. Use separate browser profiles on a shared computer. Progress does not sync automatically.
+Progress stays in your current browser profile, with a separate record for each level. The app does not send answers to the project owner or sync them across devices. Use separate browser profiles on a shared computer.
 
 Before moving, renaming or replacing the HTML file, switching devices or clearing browser data, open **Progress & settings → Export progress** once in each level that you use. Keep the JSON files private. To resume elsewhere, select the matching level and use **Import progress**. Restoring replaces only that level’s record.
 
+<details>
+<summary>Restoring backups from earlier versions</summary>
+
 Both levels accept their own v2.0.0, v2.0.1, v2.0.2 and v2.0.3 backups. The v2.1.0 backups include your saved chapters and reading marks. Earlier Level I v4 backups can also be imported. Saved scores are preserved, but review may show revised scenarios or answer text for older attempts. Historical mocks without trial designations retain their original 180-question basis.
 
+</details>
+
 ## Version history
+
+**[v2.1.0](https://github.com/hiimpharaoh/finance-practice-desk/releases/tag/v2.1.0)** added the offline textbook, feedback for each incorrect choice and interactive examples. The question bank and scoring are unchanged from v2.0.3.
+
+**[v2.0.3](https://github.com/hiimpharaoh/finance-practice-desk/releases/tag/v2.0.3)** revised 22 questions. For example, a Level II case now shows actual values alongside both forecasts so learners can check the forecast errors. Question IDs and correct answer positions stayed the same.
+
+<details>
+<summary>All versions, downloads and instructions for switching versions</summary>
 
 | Version | Scope | Availability |
 | --- | --- | --- |
@@ -68,17 +106,26 @@ Both levels accept their own v2.0.0, v2.0.1, v2.0.2 and v2.0.3 backups. The v2.1
 | [2.0.0](https://github.com/hiimpharaoh/finance-practice-desk/releases/tag/v2.0.0) | 2027 practice for Levels I and II, study index, mock scoring and revised explanations | Public download |
 | 1.0.0 | Earlier Level I practice and its original exercise bank | Private archive for the owner |
 
-![Total downloads across releases](https://img.shields.io/github/downloads/hiimpharaoh/finance-practice-desk/total?label=Total%20downloads&color=64748b)
-
 To return to a public version, open [Releases](https://github.com/hiimpharaoh/finance-practice-desk/releases), select the version and download the ZIP linked in its release notes. For v2.0.0, choose **Source code (zip)**. Extract to a separate folder. Keep the earlier file and export a progress backup before switching. Older versions may not recognize new questions, so keep a separate backup for each version. Version numbers refer to the app. The v4 label on an older progress backup describes its file format.
 
-## Sources and limitations
+![Total downloads across releases](https://img.shields.io/github/downloads/hiimpharaoh/finance-practice-desk/total?label=Total%20downloads&color=64748b)
 
-The lessons and exercises use fictional scenarios and financial formulas. AI tools assisted with drafting, research and checks, including batch checks of public reference links. Practice questions are simulations. Scores are for self-assessment and cannot predict exam results. The materials may contain errors or omissions and provide no investment advice. The exercise bank and grading engine are unchanged from v2.0.3.
+</details>
+
+## Sharing and sources
+
+Share [this project page](https://github.com/hiimpharaoh/finance-practice-desk) with classmates so each person can download a copy. Discuss the reasoning in your own words and keep backups private. The [personal study license](LICENSE.md) does not authorize reposting files, hosting a copy, redistributing the question bank or selling access.
+
+The lessons and exercises use fictional scenarios and financial formulas. AI tools assisted with drafting, research and checks, including batch checks of public reference links. Practice questions are simulations. Scores are for self-assessment and cannot predict exam results. The materials may contain errors or omissions and provide no investment advice.
+
+<details>
+<summary>Official curriculum links and rights notices</summary>
 
 For official material, consult the [2027 Level I topic outline](https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf), [2027 Level II topic outline](https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/2027-cfa_l2_topic_outline.pdf) and [Learning Ecosystem](https://www.cfainstitute.org/programs/cfa-program/learning-ecosystem). Some chapters link to earlier public overviews for background. Check important conclusions against your current curriculum. Use your own authorized account when required. Each external site has its own terms. A link gives no permission to copy or redistribute its contents.
 
 The [license](LICENSE.md) applies only to rights held by the contributors. It preserves statutory exceptions and rights granted through GitHub, including viewing and forking. Keep the notices with your copy. For other uses, obtain any necessary permission from the relevant rights holders.
+
+</details>
 
 CFA® and Chartered Financial Analyst® are registered trademarks owned by CFA Institute. CFA Institute does not sponsor, endorse, review or warrant this tool. Other marks belong to their respective owners.
 
